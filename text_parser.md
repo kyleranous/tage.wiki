@@ -1,5 +1,3 @@
-# Text Parser
-
 In the sample program 'Title', I currently have two word lists, a YES list and a NO list.
 
 ```python
