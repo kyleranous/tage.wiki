@@ -1,10 +1,15 @@
  
 ## Classes
 
-### Map()
+### GameMap()
+
+**Docstring**:
 
 ### MapTile()
+
+**Docstring**:
 
 
 ### StartTile()
 *Extends [MapTile()](#maptile())*
+**Docstring**:
