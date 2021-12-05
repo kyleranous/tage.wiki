@@ -19,3 +19,6 @@ When the program asks for an input, it then checks the answer against the 2 list
 Currently, if a more complex answer is provided, like `> Yes I am Ready`, the system will throw an error. 
 
 I need to find a way to logically parse the input and determine if the the phrase is an affirmitive or a negative.
+
+### 5 Dec 2021
+All dictionaries will be created in lower case. Any input will be passed through str.lower() to then compare against the dictionaries. 
