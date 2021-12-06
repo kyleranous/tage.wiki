@@ -1,4 +1,4 @@
-Welcome to the Text Based Adventure Game Engine
+Welcome to the Text Adventure Game Engine
 
 ## Project Roadmap
 

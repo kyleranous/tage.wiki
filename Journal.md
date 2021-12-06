@@ -1,4 +1,4 @@
-# TBAGE Project Journal
+# TAGE Project Journal
 
 ## Initial Thoughts 
 I want to create a game for my daughter Ellie, who is currently 2. I would like to use this to help encourage her imagination and creativity. The game will start as a text based adventure (like Zork) and will morph into a graphical game as she gets older. Initially I will come up with the story, but as she gets older, I would start to use some stories that she comes up with as "quests", and use her artwork to inspire the graphical components of the game as it grows. When she was older, if she was interested in continuing to grow the project, or learning programming, I would pass the project off to her. 
@@ -18,6 +18,9 @@ I would like to devise a simple scripting language so a story could be written i
 
 ## 5 DEC 2021
 I renamed the project repo to TABGE - Text Based Adventure Game Engine. This title more accurately reflects the project. I will use the engine to then create Eleanor's adventure.
+
+## 6 DEC 2021
+Renaming the Project again to TAGE - Text Adventure Game Engine. tbage was too complicated to type and constantly got mistyped as tabge. Reference [Issue 11](../issues/11)
 
 ## References
 * [Zork the Great Inner Workings](https://medium.com/swlh/zork-the-great-inner-workings-b68012952bdc) - Analysis of the Zork Text Parser

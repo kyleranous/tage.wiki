@@ -1,5 +1,5 @@
-# TBAGE Style Guide
-Style Guide for Text Based Adventure Game Engine
+# TAGE Style Guide
+Style Guide for Text Adventure Game Engine
 
 ### Basic Formatting
 * Tab is 4 spaces
