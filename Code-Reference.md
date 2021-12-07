@@ -18,4 +18,10 @@
 
 **Class Functions**:
 
+### TitleScreen()
+
+**Docstring**:
+
+**Class Functions**:
+
 ## Modules
