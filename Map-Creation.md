@@ -40,3 +40,8 @@ Above is a simple 5x5 game map. If the goal of the game is to move East from the
 | **startTile** | **cliffPath** | **cliffPath** | **cliffPath** | outCropping |
 
 Tiles marked as NONE are empty and the player would not be allowed to go there. If a player were to give a command that would take them into a NONE tile, the player would remain in the current tile and would recieve an error message telling them they can not go that way. The same would happen if a player were to enter a command to move to a tile that is "outside" of the defined map.
+
+### Tile Inventory
+Iventories in TAGE are always able to be interacted with by the player. Map Tiles will have Inventories of Items that the player could interact with (Pick Up). If the player drops an item it will be added to the Tile's inventory. 
+
+Tiles can also have "reserve" items. These are created Items that belong to the tile, but may not be in the inventory. These would include items in the spawn lists. Until the item is actually spawned, it will not be added to the Tile's inventory.
