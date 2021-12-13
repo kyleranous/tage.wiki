@@ -6,9 +6,10 @@ Style Guide for Text Adventure Game Engine
 
 ### Naming Conventions
 * Classes - Classes will be in PascalCase ex. `MapTile()`
-* Functions - Functions will be in snake_case IE `draw_title_screen()` or `MapTile.intro_text()`
+* Functions - Functions will be in snake_case ex. `draw_title_screen()` or `MapTile.intro_text()`
 * Variables - Variables will be in camelCase ex. `errorMsg`
-* Constants - constants will be in UPPER_CASE
+* Constants - Constants will be in UPPER_CASE
+* Private Functions - Private Methods will be in snake_case appended with '__' ex. `__add_spawn_item()`
 
 ### Commenting
 Classes, Functions, and Modules will have docstrings explaining simple purpose and use, users should view the code reference for in-depth information.
