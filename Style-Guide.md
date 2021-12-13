@@ -2,7 +2,7 @@
 Style Guide for Text Adventure Game Engine
 
 ### Basic Formatting
-* Tab is 4 spaces
+* Tab = 4 spaces
 
 ### Naming Conventions
 * Classes - Classes will be in PascalCase ex. `MapTile()`
