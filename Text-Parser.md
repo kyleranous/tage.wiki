@@ -22,3 +22,7 @@ I need to find a way to logically parse the input and determine if the the phras
 
 ### 5 Dec 2021
 All dictionaries will be created in lower case. Any input will be passed through str.lower() to then compare against the dictionaries. 
+
+
+### 14 Dec 2021
+Think of the text parser as a [finite state machine](https://python-course.eu/applications-python/finite-state-machine.php)
