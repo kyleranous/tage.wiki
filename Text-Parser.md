@@ -25,4 +25,4 @@ All dictionaries will be created in lower case. Any input will be passed through
 
 
 ### 14 Dec 2021
-Think of the text parser as a [finite state machine](https://python-course.eu/applications-python/finite-state-machine.php)
+Think of the text parser as a [finite state machine](https://python-course.eu/applications-python/finite-state-machine.php). Different states will start to decipher the text in different ways. Need to talk to Kate about modeling simple sentence structure and start building word lists.
