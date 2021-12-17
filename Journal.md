@@ -17,11 +17,13 @@ There will also need to be a library of stories that can be pulled from. I may a
 I would like to devise a simple scripting language so a story could be written in a text editor with calls for inputs, and the ability to add items to the database and parsed by python to run a story. This would allow Chapters to be added to the game without needing to be hard coded in python. I am not entirely sure how this would be done.
 
 ## 5 DEC 2021
-I renamed the project repo to TABGE - Text Based Adventure Game Engine. This title more accurately reflects the project. I will use the engine to then create Eleanor's adventure.
+I renamed the project repo to TBAGE - Text Based Adventure Game Engine. This title more accurately reflects the project. I will use the engine to then create Eleanor's adventure.
 
 ## 6 DEC 2021
 Renaming the Project again to TAGE - Text Adventure Game Engine. tbage was too complicated to type and constantly got mistyped as tabge. Reference [Issue 11](../issues/11)
 
+## 16 DEC 2021
+I have created a subredit that is ATM private to share information on the development of the game engine. I have also created a discord. I have put the links in the documentation, and I need to start posting some information there. Once I finish a demo (Still a lot of work there) I need to start getting outside feedback
 ## References
 * [Zork the Great Inner Workings](https://medium.com/swlh/zork-the-great-inner-workings-b68012952bdc) - Analysis of the Zork Text Parser
 * [How to Write a Text Adventure in Python Part 2: The World Space](https://letstalkdata.com/2014/08/how-to-write-a-text-adventure-in-python-part-2-the-world-space/)
